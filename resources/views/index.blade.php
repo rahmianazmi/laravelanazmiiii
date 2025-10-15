@@ -11,7 +11,7 @@
 <div class="container">
   <div class="row">
     <div class="col-md-12">
-      <nav class="navbar navbar-expand-lg bg-body-tertiary border border-black my-4 shadow-lg rounded-3">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary  border border-black my-4 shadow-lg rounded-3">
   <div class="container-fluid">
      <img src="Logo_SMK_Negeri_4_Tasikmalaya.png" alt="Bootstrap" width="30" height="30">
     </a>
@@ -86,134 +86,6 @@
         </div>
       
   <!--TUTUP SECTION BERITA-->
-
-  <!--SECTION GALERI-->
-  <div class="row my-5">
-    <div class="col-12">
-      <h2>Galeri</h2>
-      <div class="row">
-        <div class="col-3">
-          <div class="card">
-            <div class="card-header">
-               <img width="100%" src="images (1).jpeg" alt="">
-            </div>
-            </div>
-          </div>
-          <div class="col-3">
-          <div class="card">
-            <div class="card-header">
-              <img width="100%" src="images (4).jpeg" alt="">
-            </div>
-            </div>
-          </div>
-          <div class="col-3">
-          <div class="card">
-            <div class="card-header">
-              <img width="100%" src="images (2).jpeg" alt="">
-            </div>
-            </div>
-          </div>
-          <div class="col-3">
-          <div class="card">
-            <div class="card-header">
-              <img width="100%" src="images (3).jpeg" alt="">
-            </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!--tutup-->
-
-    <!--section kompetensi keahlian-->
-    <div class="card my-5">
-  <div class="card-header text-center">
-    <h2>Kompetensi Keahlian</h2>
-  </div>
-
-  <div class="row my-3">
-    <div class="col-12">
-      <div class="row g-3">
-        
-        <!-- Teknik Komputer dan Jaringan -->
-        <div class="col-md-4">
-          <div class="card h-100">
-            <div class="card-header text-center">
-              <img src="logo tjkt.png" alt="Teknik Komputer dan Jaringan" class="img-fluid">
-            </div>
-            <div class="card-body d-flex flex-column">
-              <h4>Teknik Komputer dan Jaringan</h4>
-              <p class="mb-0">
-                Teknik Komputer dan Jaringan merupakan ilmu berbasis Teknologi Informasi dan Komunikasi terkait kemampuan algoritma, dan pemrograman komputer, perakitan komputer, perakitan jaringan komputer, dan pengoperasian perangkat lunak, dan internet.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Rekayasa Perangkat Lunak -->
-        <div class="col-md-4">
-          <div class="card h-100">
-            <div class="card-header text-center">
-              <img src="logopplg.jpeg" alt="Rekayasa Perangkat Lunak" class="img-fluid">
-            </div>
-            <div class="card-body d-flex flex-column">
-              <h4>Rekayasa Perangkat Lunak</h4>
-              <p class="mb-0">
-                Rekayasa Perangkat Lunak (RPL) adalah satu bidang profesi yang mendalami cara-cara pengembangan perangkat lunak termasuk pembuatan, pemeliharaan, manajemen organisasi, dan kualitas.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Teknik dan Bisnis Sepeda Motor -->
-        <div class="col-md-4">
-          <div class="card h-100">
-            <div class="card-header text-center">
-              <img src="logotsm.jpeg" alt="Teknik dan Bisnis Sepeda Motor" class="img-fluid">
-            </div>
-            <div class="card-body d-flex flex-column">
-              <h4>Teknik dan Bisnis Sepeda Motor</h4>
-              <p class="mb-0">
-                Teknik dan Bisnis Sepeda Motor adalah kompetensi keahlian pada bidang teknologi otomotif yang menekankan keterampilan pelayanan jasa mekanik kendaraan sepeda motor roda dua.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Desain Komunikasi Visual -->
-        <div class="col-md-4">
-          <div class="card h-100">
-            <div class="card-header text-center ">
-              <img src="logodkv.jpeg" alt="Desain Komunikasi Visual" class="img-fluid">
-            </div>
-            <div class="card-body d-flex flex-column">
-              <h4>Desain Komunikasi Visual</h4>
-              <p class="mb-0">
-                Jurusan DKV (Desain Komunikasi Visual) di SMKN 4 Tasikmalaya adalah program keahlian yang mengajarkan siswa untuk menciptakan dan menyampaikan pesan melalui media visual, seperti desain grafis, ilustrasi, animasi, dan multimedia, dengan fokus pada penggunaan teknologi dan perangkat lunak desain terkini untuk mempersiapkan mereka berkarier di industri kreatif.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Teknik Otomasi Industri -->
-        <div class="col-md-4">
-          <div class="card h-100">
-            <div class="card-header text-center">
-              <img src="logotoi.jpeg" alt="Teknik Otomasi Industri" class="img-fluid">
-            </div>
-            <div class="card-body d-flex flex-column">
-              <h4>Teknik Otomasi Industri</h4>
-              <p class="mb-0">
-                Teknik Otomasi Industri, yang merupakan program keahlian di bidang teknik kelistrikan. Jurusan ini mendalami penanganan sistem otomasi, otomatisasi, dan penggunaan teknologi dalam industri untuk menghasilkan tenaga kerja terampil di bidang tersebut.
-              </p>
-            </div>
-          </div>
-        </div>
-
-      </div> <!-- end row g-3 -->
-    </div> <!-- end col-12 -->
-  </div> <!-- end row my-3 -->
-</div> <!-- end main card -->
 
   <!--SECTION GALERI-->
   <div class="row my-5">

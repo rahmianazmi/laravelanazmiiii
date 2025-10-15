@@ -66,7 +66,7 @@
             />
           </div>
         </div>
-      @endforeach
+      @endforeach 
     </div>
   </div>
   <!-- TUTUP SECTION GALERI -->

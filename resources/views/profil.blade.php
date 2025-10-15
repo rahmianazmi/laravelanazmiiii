@@ -138,23 +138,141 @@ dan Pemerintah Provinsi Jawa Barat, agar berdirinya SMK Negeri di Kecamatan Purb
 14.Sekolah memiliki sarana prasaranasesuai dengan standar pelayanan minimal pendidikan dan standar IDUKA pada tahun 2026.<br>
 15.Sekolah memiliki Teaching Factory di semua program keahlian yang sesuai dengan standar industri dan representatif pada tahun 2024.<br>
 16.Sekolah melaksanakan program menumbuh kembangkan Budi Pekerti dan akhlak mulia melalui pendidikan karakter pada kegiatan, intra, ekstra kurikuler dan non kurikuler.<br>
-
-<h2 class="mt-4 mb-2" id="visi" text-center>Identitas Sekolah Menengah Kejuruan Negeri 4 Tasikmalaya</h2>
-  <p class="card-text text" >
-a.	Nama Sekolah	:	SMK Negeri 4 Kota Tasikmalaya <br>
-b.	NPSN	:	20276063<br>
-c.	Nomor Statistik Sekolah	:	401327810004<br>
-d.	Alamat	:	
-Jalan	:	Jl Depok RT 02 RW 05<br>
-Kelurahan	:	Sukamenak<br>
-Kecamatan	:	Purbaratu<br>
-Kota	:	Tasikmalaya<br>
   </p>
   </div>
 </div>
 </div></div>
 
 <!--tutup-->
+<div class="card my-5">
+  <div class="card-header text-center">
+    <h2>Kompetensi Keahlian</h2>
+  </div>
+
+  <div class="row my-3 g-4">
+    <!-- Teknik Komputer dan Jaringan -->
+    <div class="col-md-4">
+      <div class="card h-100 d-flex flex-column">
+        <div class="text-center p-3">
+          <img src="logo tjkt.png" alt="Teknik Komputer dan Jaringan" class="img-fluid" style="max-height: 150px; max-width: 100%; object-fit: contain;">
+        </div>
+        <div class="card-body d-flex flex-column">
+          <h4 class="text-center">Teknik Komputer dan Jaringan</h4>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rekayasa Perangkat Lunak -->
+    <div class="col-md-4">
+      <div class="card h-100 d-flex flex-column">
+        <div class="text-center p-3">
+          <img src="logopplg.jpeg" alt="Rekayasa Perangkat Lunak" class="img-fluid" style="max-height: 150px; max-width: 100%; object-fit: contain;">
+        </div>
+        <div class="card-body d-flex flex-column">
+          <h4 class="text-center">Rekayasa Perangkat Lunak</h4>
+        </div>
+      </div>
+    </div>
+
+    <!-- Teknik dan Bisnis Sepeda Motor -->
+    <div class="col-md-4">
+      <div class="card h-100 d-flex flex-column">
+        <div class="text-center p-3">
+          <img src="logotsm.jpeg" alt="Teknik dan Bisnis Sepeda Motor" class="img-fluid" style="max-height: 150px; max-width: 100%; object-fit: contain;">
+        </div>
+        <div class="card-body d-flex flex-column">
+          <h4 class="text-center">Teknik dan Bisnis Sepeda Motor</h4>
+        </div>
+      </div>
+    </div>
+
+    <!-- Desain Komunikasi Visual -->
+    <div class="col-md-4">
+      <div class="card h-100 d-flex flex-column">
+        <div class="text-center p-3">
+          <img src="logodkv.jpeg" alt="Desain Komunikasi Visual" class="img-fluid" style="max-height: 150px; max-width: 100%; object-fit: contain;">
+        </div>
+        <div class="card-body d-flex flex-column">
+          <h4 class="text-center">Desain Komunikasi Visual</h4>
+        </div>
+      </div>
+    </div>
+
+    <!-- Teknik Otomasi Industri -->
+    <div class="col-md-4">
+      <div class="card h-100 d-flex flex-column">
+        <div class="text-center p-3">
+          <img src="logotoi.jpeg" alt="Teknik Otomasi Industri" class="img-fluid" style="max-height: 150px; max-width: 100%; object-fit: contain;">
+        </div>
+        <div class="card-body d-flex flex-column">
+          <h4 class="text-center">Teknik Otomasi Industri</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container my-4">
+  <h2 class="text-center mb-4">IDENTITAS SEKOLAH</h2>
+  <div class="text-center mb-4">
+    <img src="https://smkn4tsm-frida.vercel.app/_nuxt/LOGO-SMK4.Ba-Cc_BE.png" class="rounded" alt="Logo SMK Negeri 4" style="max-height: 300px; width: auto;">
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <table class="table table-borderless mb-0">
+        <tbody>
+          <tr>
+            <td style="width: 25%; font-weight: 600;">Nama Sekolah</td>
+            <td style="width: 5%;">:</td>
+            <td>SMK Negeri 4 Kota Tasikmalaya</td>
+          </tr>
+          <tr>
+            <td style="font-weight: 600;">NPSN</td>
+            <td>:</td>
+            <td>20276063</td>
+          </tr>
+          <tr>
+            <td style="font-weight: 600;">Alamat</td>
+            <td>:</td>
+            <td>Jl Depok RT 02 RW 05, Kelurahan Sukamenak, Kecamatan Purbaratu, Kota Tasikmalaya, Provinsi Jawabarat</td>
+          </tr>
+          <tr>
+            <td style="font-weight: 600;">Telp/faks</td>
+            <td>:</td>
+            <td>(0265) 7528981</td>
+          </tr>
+          <tr>
+            <td style="font-weight: 600;">Email</td>
+            <td>:</td>
+            <td>info@smkn4-tsm.sch.id</td>
+          </tr>
+          <tr>
+            <td style="font-weight: 600;">Tahun Berdiri/Beroperasi</td>
+            <td>:</td>
+            <td>2010</td>
+          </tr>
+          <tr>
+            <td style="font-weight: 600;">Nomor SK Pendirian</td>
+            <td>:</td>
+            <td>420/9/SK-BPPT/2012</td>
+          </tr>
+          <tr>
+            <td style="font-weight: 600;">Tanggal SK Pendirian</td>
+            <td>:</td>
+            <td>06 Februari 2012</td>
+          </tr>
+          <tr>
+            <td style="font-weight: 600;">Kepemilikan</td>
+            <td>:</td>
+            <td>Pemerintah Daerah</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
 
 
 
